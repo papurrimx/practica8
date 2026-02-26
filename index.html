@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halo: Enciclopedia Completa del Universo</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .grid-facciones {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .faccion-card {
+            background: rgba(0, 0, 0, 0.5);
+            border: 2px solid #f78d14;
+            border-radius: 15px;
+            padding: 15px;
+            margin-bottom: 20px;
+            transition: transform 0.3s;
+        }
+        
+        .faccion-card:hover {
+            transform: scale(1.02);
+            border-color: #2460a7;
+        }
+        
+        .faccion-card h3 {
+            color: #f78d14;
+            border-bottom: 2px solid #2460a7;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+        
+        .faccion-card img {
+            width: 100%;
+            height: auto;
+            max-height: 250px;
+            object-fit: contain;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            background-color: #0a0f0f;
+        }
+        
+        .imagen-principal {
+            width: 100%;
+            height: auto;
+            max-width: 1200px;
+            max-height: 600px;
+            object-fit: contain;
+            border-radius: 15px;
+            display: block;
+            margin: 0 auto;
+            background-color: #0a0f0f;
+        }
+        
+        .perfil-img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid #f78d14;
+        }
+        
+        .seccion-titulo {
+            color: #f78d14;
+            font-size: 2em;
+            margin: 30px 0 20px 0;
+            border-bottom: 3px solid #2460a7;
+            padding-bottom: 10px;
+            text-shadow: 2px 2px 4px black;
+        }
+        
+        .stats {
+            background: rgba(36, 96, 167, 0.3);
+            padding: 5px 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+            font-size: 0.9em;
+        }
+        
+        .peligro {
+            color: #ff4444;
+            font-weight: bold;
+        }
+        
+        .lider {
+            color: #f78d14;
+            font-style: italic;
+        }
+        
+        @media (max-width: 768px) {
+            .grid-facciones {
+                grid-template-columns: 1fr;
+            }
+            
+            .perfil-img {
+                width: 120px;
+                height: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div id="titulo">
+            <img src="img/logo.png" alt="Logo UNSC" id="logo" />
+            <h1>Halo: La Saga Definitiva - Enciclopedia Extendida</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#humanos">Humanos</a></li>
+                <li><a href="#covenant">Covenant</a></li>
+                <li><a href="#flood">Flood</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section style="width: 100%; float: none; margin-right: 0;">
+        <h1>El Universo Expandido de Halo</h1>
+        <p><strong>Autor/Recopilador:</strong> Josue Eli Tapia Jimenez - Fan Nivel Spartan</p>
+        <div>
+            <img src="img/contenido.jpg" alt="Master Chief" class="imagen-principal">
+            <p style="text-align: center; margin: 20px 0;"><span style="font-size: 1.5em;">GUIA COMPLETA DEL UNIVERSO HALO</span></p>
+        </div>
+        <p style="font-size: 1.1em; line-height: 1.6;">
+            Bienvenido a la enciclopedia mas completa del universo Halo. Aqui encontraras informacion detallada sobre todas las facciones, razas y personajes que hacen de esta saga una de las mas ricas de la ciencia ficcion. Desde los valientes Spartans hasta el terrorifico Gravemind, cubrimos absolutamente todo.
+        </p>
+    </section>
+
+    <section style="width: 100%; float: none; margin-right: 0;" id="humanos">
+        <h2 class="seccion-titulo">HUMANIDAD: LOS DEFENSORES DE LA TIERRA</h2>
+        
+        <div class="grid-facciones">
+            <div class="faccion-card">
+                <h3>SPARTANS - PROGRAMA ORION/SPARTAN-II</h3>
+                <img src="img/spartans.jpg" alt="Spartans" onerror="this.src='https://via.placeholder.com/300x200?text=Spartans'">
+                <div class="stats">
+                    <p>Designacion: Spartan-II, Spartan-III, Spartan-IV</p>
+                    <p>Programa: ORION/SPARTAN</p>
+                    <p>Lider: John-117 (Jefe Maestro)</p>
+                </div>
+                <p>Los Spartans son la maxima expresion del poder militar humano. Creados originalmente por el Dr. Halsey, estos supersoldados poseen reflejos aumentados, fuerza sobrehumana y estan equipados con la armadura Mjolnir. El mas famoso es el Jefe Maestro John-117, el "Demonio" para el Covenant. Los Spartan-II son los originales, secuestrados de niños y reemplazados por clones. Los Spartan-III eran voluntarios huerfanos creados para misiones suicidas. Los Spartan-IV son voluntarios adultos con menos aumentos pero igual de letales.</p>
+                <p><strong>Habilidad especial:</strong> Velocidad, fuerza y resistencia sobrehumanas + Armadura Mjolnir con escudos de energia.</p>
+            </div>
+
+            <div class="faccion-card">
+                <h3>MARINES - INFANTERIA DEL UNSC</h3>
+                <img src="img/marines.jpg" alt="Marines UNSC" onerror="this.src='https://via.placeholder.com/300x200?text=Marines'">
+                <div class="stats">
+                    <p>Rama: Ejercito/Infanteria Naval</p>
+                    <p>Lema: "Ever Vigilant" (Siempre Vigilantes)</p>
+                    <p>Comandante: Sargento Johnson (el mas legendario)</p>
+                </div>
+                <p>La columna vertebral de la guerra contra el Covenant. Hombres y mujeres comunes que demuestran un valor extraordinario. Armados con rifles MA5, ametralladoras y lanzacohetes, estos soldados aguantan la linea contra probabilidades imposibles. Personajes como el Sargento Avery Johnson se convierten en leyendas. No tienen aumentos, solo puro coraje y determinacion. "En mis tiempos, ¡no teníamos tanques sofisticados! Teníamos palos. ¡Dos palos y una piedra para todo el pelotón! ¡Y teníamos que compartir la piedra!"</p>
+                <p><strong>Habilidad especial:</strong> Determinacion humana + Buen manejo en artilleria pesada.</p>
+            </div>
+
+            <div class="faccion-card">
+                <h3>ODST - ORBITAL DROP SHOCK TROOPS</h3>
+                <img src="img/odst.jpg" alt="ODST" onerror="this.src='https://via.placeholder.com/300x200?text=ODST'">
+                <div class="stats">
+                    <p>Apodo: "Helljumpers" (Saltadores del Infierno)</p>
+                    <p>Especialidad: Inserciones orbitales</p>
+                    <p>Unidad: 105 Regimiento de Reconocimiento</p>
+                </div>
+                <p>Los ODST son la elite entre los humanos comunes. Estos paracaidistas de combate se lanzan desde la orbita en capsulas SOEIV. Caen como meteoritos directamente en zonas de guerra. No tienen aumentos, pero su entrenamiento es brutal y su valentia, legendaria. Son conocidos por sus cascos distintivos y su lema: "Con los pies por delante al infierno!"</p>
+                <p><strong>Habilidad especial:</strong> Inserciones precisas desde orbita + Visor tactico con modo nocturno + habilidades tacticas iguales alas de un spartan.</p>
+            </div>
+        </div>
+    </section>
+
+    <section style="width: 100%; float: none; margin-right: 0;" id="covenant">
+        <h2 class="seccion-titulo">EL COVENANT - EL GRAN VIAJE</h2>
+        
+        <div class="grid-facciones">
+            <div class="faccion-card">
+                <h3>ELITES (SANGHEILI) - GUERREROS SANGHEILI</h3>
+                <img src="img/elites.jpg" alt="Elites" onerror="this.src='https://via.placeholder.com/300x200?text=Elites'">
+                <div class="stats">
+                    <p>Raza: Sangheili</p>
+                    <p>Rango: Guerreros de elite</p>
+                    <p>Lider: Thel 'Vadam (Arbiter)</p>
+                </div>
+                <p>Los Elites son la casta guerrera del Covenant. Honorables, orgullosos y letales. Poseen fuerza sobrehumana, mandibulas filosas y una cultura guerrera milenaria. Originalmente eran los lideres militares hasta que los Brutes los traicionaron. Llevan armadura energetica y empunan espadas de energia. El Arbiter es el mas famoso, un hereje que se redimio y se alio con la humanidad.</p>
+                <p><strong>Habilidad especial:</strong> Escudos de energia + Sigilo activo + Espada de energia.</p>
+            </div>
+
+            <div class="faccion-card">
+                <h3>GRUNTS (UNGG OY) - LOS TRABAJADORES</h3>
+                <img src="img/grunts.jpg" alt="Grunts" onerror="this.src='https://via.placeholder.com/300x200?text=Grunts'">
+                <div class="stats">
+                    <p>Raza: Unggoy</p>
+                    <p>Planeta: Balaho</p>
+                    <p>Atmosfera: Metano</p>
+                </div>
+                <p>La raza mas numerosa del Covenant. Pequeños, rechonchos y con tanques de metano en la espalda. Son cobardes por naturaleza, pero en manada pueden ser peligrosos. Les encanta quejarse y explotar. Sus frases son iconicas: "No me dispares, no tengo un arma!... ES MENTIRA!" Originalmente eran una raza esclavizada que se rebelo y fue incorporada al Covenant.</p>
+                <p><strong>Habilidad especial:</strong> Lanzagranadas de plasma + Huir dramaticamente + Frases comicas.</p>
+            </div>
+
+            <div class="faccion-card">
+                <h3>JACKALS (KIG-YAR) - SNIPERS PICO-PAJARO</h3>
+                <img src="img/jackals.jpg" alt="Jackals" onerror="this.src='https://via.placeholder.com/300x200?text=Jackals'">
+                <div class="stats">
+                    <p>Raza: Kig-Yar</p>
+                    <p>Planeta: Eayn</p>
+                    <p>Especialidad: Exploracion y francotiradores</p>
+                </div>
+                <p>Criaturas aviares con picos y garras. Son mercenarios natos, mas leales al dinero que a la religion. Actuan como exploradores y francotiradores. Usan escudos de punto de luz para protegerse mientras disparan. Son rapidos, agiles y molestos. Los Snipers Jackal son la pesadilla de cualquier jugador en Legendario.</p>
+                <p><strong>Habilidad especial:</strong> Escudo portatil + Rifles de plasma de precision .</p>
+            </div>
+
+            <div class="faccion-card">
+                <h3>HUNTERS (LEKGOLO) - MUROS ANDANTES</h3>
+                <img src="img/hunters.jpg" alt="Hunters" onerror="this.src='https://via.placeholder.com/300x200?text=Hunters'">
+                <div class="stats">
+                    <p>Raza: Lekgolo (gusanos)</p>
+                    <p>Forma: Colonia de gusanos</p>
+                    <p>Armamento: Cañon de combustible</p>
+                </div>
+                <p>Los Hunters NO son individuos, sino colonias de gusanos simbioticos que se unen para formar una criatura masiva. Cada Hunter pesa varias toneladas y lleva un escudo masivo hecho de metal y un cañon de combustible que dispara proyectiles de plasma explosivos. Son extremadamente fuertes y siempre aparecen en pares. Para matarlos, dispara a la carne naranja en su espalda.</p>
+                <p><strong>Habilidad especial:</strong> Cañon de combustible + Escudo impenetrable + Modo tanque viviente.</p>
+            </div>
+
+            <div class="faccion-card">
+                <h3>BRUTES (JIRALHANAE) - LA FUERZA BRUTA</h3>
+                <img src="img/brutes.jpg" alt="Brutes" onerror="this.src='https://via.placeholder.com/300x200?text=Brutes'">
+                <div class="stats">
+                    <p>Raza: Jiralhanae</p>
+                    <p>Planeta: Doisac</p>
+                    <p>Lider: Tartarus</p>
+                </div>
+                <p>Gorilas gigantes tecnologicamente avanzados. Son la raza mas salvaje y agresiva del Covenant. Reemplazaron a los Elites como protectores de los Profetas. Usan martillos de gravedad y rifles de rafaga. Cuando se enfurecen, entran en "berserker" y atacan sin control. Tartarus, el lider de los Brutes, empuna el Martillo del Destino.</p>
+                <p><strong>Habilidad especial:</strong> Martillo de gravedad + Modo berserker + Lanzar todo lo que encuentran.</p>
+            </div>
+
+            <div class="faccion-card">
+                <h3>PROFETAS (SAN'SHYUUM) - LOS LIDERES</h3>
+                <img src="img/prophets.jpg" alt="Profetas" onerror="this.src='https://via.placeholder.com/300x200?text=Profetas'">
+                <div class="stats">
+                    <p>Raza: San'Shyuum</p>
+                    <p>Lideres: Profeta de la Verdad, Piedad, Dolor</p>
+                    <p>Capital: High Charity</p>
+                </div>
+                <p>Los gobernantes del Covenant. Criaturas pequeñas, arrugadas y flotantes en sillas de gravedad. Manipulan a todas las razas con mentiras religiosas sobre "El Gran Viaje" que en realidad activaria los anillos Halo y mataria a todos. El Profeta de la Verdad es el principal antagonista en Halo 2 y 3. Son inteligentes, manipuladores y egoistas.</p>
+                <p><strong>Habilidad especial:</strong> Manipulacion + Silla flotante + Siempre tienen a alguien mas que pelee por ellos.</p>
+            </div>
+        </div>
+    </section>
+
+       <section class="seccion-completa" id="flood">
+        <h2 class="seccion-titulo">EL FLOOD - LA PLAGA PARASITARIA</h2>
+        
+        <div class="grid-facciones">
+            <div class="faccion-card">
+                <h3>FLOOD - FORMAS DE INFECCION</h3>
+                <img src="img/flood.jpg" alt="Flood" onerror="this.src='https://via.placeholder.com/300x200?text=Flood'">
+                <div class="stats peligro">
+                    <p>NIVEL DE AMENAZA: EXTINCION COSMICA</p>
+                    <p>Origen: Precursor corrompido</p>
+                    <p>Objetivo: Consumir toda vida consciente</p>
+                </div>
+                <p>El Flood es un parasito que infecta y controla a otros seres. Comienza como esporas, luego Formas de Infeccion que convierten a los huespedes en Formas Combatientes. Una vez que acumulan suficiente biomasa, crean Formas Estacionarias que desarrollan inteligencia. Es la mayor amenaza en el universo Halo. Los Forerunners no pudieron vencerlo, solo contenerlo con los anillos.</p>
+                <p><strong>Habilidad especial:</strong> Infectar cuerpos + Armas organicas + Crecer exponencialmente.</p>
+            </div>
+
+            <!-- GRAVEMIND CON AUDIO ESPECIAL -->
+            <div class="faccion-card" id="gravemind-card">
+                <h3>GRAVEMIND - LA MENTE COLECTIVA</h3>
+                <img src="img/gravemind.jpg" alt="Gravemind" onerror="this.src='https://via.placeholder.com/300x200?text=Gravemind'">
+                <div class="stats peligro">
+                    <p>ENTIDAD: INTELIGENCIA COLECTIVA</p>
+                    <p>Primera aparicion: Halo 2</p>
+                </div>
+                <p>El Gravemind es la inteligencia central del Flood. Se forma cuando el Flood acumula suficiente biomasa y recuerdos de especies consumidas. Es una entidad consciente, malvada y poetica. Habla en pentametro yambico. Manipula a Jefe Maestro y al Arbiter para sus propios fines. Su frase iconica: "Yo soy un monumento a todos sus pecados."</p>
+                <p><strong>Habilidad especial:</strong> Control total del Flood + Manipulacion + Sabiduria corrupta.</p>
+                
+                <!-- AUDIO EXCLUSIVO DEL GRAVEMIND CON FRASE ÉPICA -->
+                <div class="gravemind-audio-container">
+                    <button onclick="document.getElementById('gravemindAudio').play()" class="boton-gravemind">
+                        ⚠️ VOZ RESCATADA DE UN CASCO ODST ⚠️
+                    </button>
+                    
+                    <p class="texto-odst">
+                        "Recuperado del sistema de memoria de un casco ODST<br>
+                        encontrado en Instalación 04. El marine fue absorbido<br>
+                        por el Flood hace 78 horas. La transmisión continúa..."
+                    </p>
+                    
+                    <audio id="gravemindAudio">
+                        <source src="img/gravemind.mp3" type="audio/mpeg">
+                        Tu navegador no soporta el elemento de audio.
+                    </audio>
+                    
+                    <div class="gravemind-footer">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="seccion-completa">
+        <h2 class="seccion-titulo">ARMAMENTO COMPARATIVO</h2>
+        
+        <div class="armamento-container">
+            <div class="armamento-card humano">
+                <h3>HUMANAS</h3>
+                <ul>
+                    <li>MA5B/C/D - Rifle de asalto</li>
+                    <li>M6D - Pistola</li>
+                    <li>SRS99 - Rifle de francotirador</li>
+                    <li>M41 SPNKR - Lanzacohetes</li>
+                    <li>M9 - Granada de fragmentacion</li>
+                </ul>
+            </div>
+            
+            <div class="armamento-card covenant">
+                <h3>COVENANT</h3>
+                <ul>
+                    <li>Rifle de plasma</li>
+                    <li>Pistola de plasma</li>
+                    <li>Needler - Cristales explosivos</li>
+                    <li>Espada de energia</li>
+                    <li>Granada de plasma</li>
+                </ul>
+            </div>
+            
+            <div class="armamento-card forerunner">
+                <h3>FORERUNNER</h3>
+                <ul>
+                    <li>Pistola Sentinel</li>
+                    <li>Rifle Sentinel</li>
+                    <li>Incinerator</li>
+                    <li>Lightrifle</li>
+                    <li>Binary Rifle</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <aside class="aside-perfil">
+        <h1>INFORMACION DEL RECOPILADOR</h1>
+        <div class="perfil-container">
+            <div class="perfil-imagen">
+                <img src="img/perfil.jpg" alt="Perfil del Alumno" class="perfil-img">
+            </div>
+            <div class="perfil-datos">
+                <p><strong>Nombre:</strong> Josue Eli Tapia Jimenez</p>
+                <p><strong>Correo:</strong> Josue.tapia46@unach.mx</p>
+                <p><strong>Tema:</strong> Halo - Enciclopedia Completa</p>
+                <p><strong>Rango en Halo:</strong> Heroe Legendario</p>
+                <p><strong>Juego favorito:</strong> Halo: Reach / Halo 3</p>
+                <p><strong>Arma favorita:</strong> Espada de Energia / MA5C</p>
+                <p class="perfil-enlaces">
+                    <a href="https://www.halowaypoint.com/" target="_blank">Sitio Oficial Halo</a> | 
+                    <a href="https://www.halopedia.org/" target="_blank">Halopedia</a>
+                </p>
+            </div>
+        </div>
+    </aside>
+
+    <footer>
+        <p>Instalacion 04 - Zona de lanzamiento</p>
+        <p class="frase-legendaria">"Spartans never die, they're just missing in action"</p>
+        <p>Enciclopedia creada por un verdadero fan - Basada en los juegos, libros y lore expandido</p>
+        <p>&copy; 2024 Derechos reservados - Halo pertenece a Microsoft/343 Industries - Homenaje de fan</p>
+        <p class="grito-guerra">¡POR LA TIERRA! ¡POR EL UNSC! ¡POR HALO!</p>
+    </footer>
+</body>
+</html>
